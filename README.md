@@ -1,2 +1,2 @@
 # payments-platform
-A payment risk scoring system that can use both traditional rules engine and AI models to evaluate risk associated with a payment transaction
+Monorepo-based fintech-style payment system inspired by production architectures used in modern payment platforms

@@ -1,6 +1,7 @@
 package com.payment.platform.payment.controller;
 
-import com.payment.platform.payment.model.*;
+import com.payment.platform.payment.model.dto.ChargeRequest;
+import com.payment.platform.payment.model.dto.ChargeResponse;
 import com.payment.platform.payment.service.ChargeService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;

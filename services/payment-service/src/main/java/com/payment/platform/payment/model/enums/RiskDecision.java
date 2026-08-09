@@ -1,4 +1,4 @@
-package com.payment.platform.payment.model;
+package com.payment.platform.payment.model.enums;
 
 public enum RiskDecision {
     APPROVE,

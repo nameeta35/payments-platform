@@ -1,15 +1,8 @@
-package com.payment.platform.payment.model;
+package com.payment.platform.payment.model.dto;
 
-public class ChargeResponse {
+import com.payment.platform.payment.model.enums.ChargeStatus;
 
-    private String chargeId;
-    private ChargeStatus status;
-
-    public ChargeResponse(String chargeId, ChargeStatus status) {
-        this.chargeId = chargeId;
-        this.status = status;
-    }
-
-    public String getChargeId() { return chargeId; }
-    public ChargeStatus getStatus() { return status; }
-}
+public record ChargeResponse(
+        String chargeId,
+        ChargeStatus status
+) {}

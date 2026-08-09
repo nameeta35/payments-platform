@@ -1,95 +1,51 @@
-package com.payment.platform.payment.model;
+package com.payment.platform.payment.model.dto;
 
-import jakarta.persistence.*;
-import java.time.Instant;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
 
-@Entity
-@Table(name = "charges")
-public class Charge {
+public class ChargeRequest {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.UUID)
-    private String id;
-
-
-    @Column(nullable = false)
+    @NotBlank
     private String cardToken;
 
-
-    @Column(nullable = false)
+    @NotNull
+    @Positive
     private Long amount;
 
-
-    @Column(nullable = false)
+    @NotBlank
     private String currency;
 
-
-    @Column(nullable = false)
+    @NotBlank
     private String merchantId;
 
-
-    @Column(nullable = false)
+    @NotBlank
     private String customerId;
-
 
     private String deviceId;
 
 
-    @Enumerated(EnumType.STRING)
-    @Column(nullable = false)
-    private ChargeStatus status;
-
-
-    @Column(nullable = false)
-    private Instant createdAt;
-
-
-    public Charge() {
+    public String getCardToken() {
+        return cardToken;
     }
 
-
-    @PrePersist
-    public void prePersist() {
-        createdAt = Instant.now();
+    public Long getAmount() {
+        return amount;
     }
 
-
-    public String getId() {
-        return id;
+    public String getCurrency() {
+        return currency;
     }
 
-
-    public void setCardToken(String cardToken) {
-        this.cardToken = cardToken;
+    public String getMerchantId() {
+        return merchantId;
     }
 
-
-    public void setAmount(Long amount) {
-        this.amount = amount;
+    public String getCustomerId() {
+        return customerId;
     }
 
-
-    public void setCurrency(String currency) {
-        this.currency = currency;
-    }
-
-
-    public void setMerchantId(String merchantId) {
-        this.merchantId = merchantId;
-    }
-
-
-    public void setCustomerId(String customerId) {
-        this.customerId = customerId;
-    }
-
-
-    public void setDeviceId(String deviceId) {
-        this.deviceId = deviceId;
-    }
-
-
-    public void setStatus(ChargeStatus status) {
-        this.status = status;
+    public String getDeviceId() {
+        return deviceId;
     }
 }

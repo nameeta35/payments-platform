@@ -18,7 +18,6 @@ public class RuleBasedRiskEngine implements RiskEngine {
         if (request.getAmount() > 1000) {
             score += 0.3;
         }
-
         if (score >= 0.8) {
             decision = RiskDecision.DECLINE;
         } else if (score >= 0.5) {

@@ -1,12 +1,6 @@
 # payments-platform
 Monorepo-based fintech-style payment system inspired by production architectures used in modern payment platforms
 
-## Architecture Decisions
-
-Key design decisions are documented using Architecture Decision Records (ADRs):
-
-- [ADR-001: Separate Risk Assessment from Charge Entity](docs/architecture/ADR-001-risk-assessment-model-design.md)
-
 ## Production Considerations
 
 ### Risk Latency
